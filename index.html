@@ -1,4 +1,8 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Boda Martin &amp; Yahely</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,12 +26,14 @@
   color-scheme:light;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;padding-top:env(safe-area-inset-top,0px);scroll-padding-top:env(safe-area-inset-top,0px)}
 html.locked,html.locked body{overflow:hidden;height:100%}
-body{margin:0;background:var(--white);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:15px;line-height:1.75;overflow-x:hidden}
+body{margin:0;padding:0;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);background:var(--white);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:15px;line-height:1.75;overflow-x:hidden}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 button{font:inherit;color:inherit}
+img{max-width:100%}
+[hidden]:not([hidden=until-found i]){display:none!important}
 
 /* ---------- utilidades ---------- */
 .inner{max-width:720px;margin:0 auto;padding-block:4.5rem;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px));text-align:center}
@@ -40,7 +46,7 @@ button{font:inherit;color:inherit}
 .orn::before,.orn::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold-light))}
 .orn::after{transform:scaleX(-1)}
 .orn i{width:7px;height:7px;background:var(--gold);transform:rotate(45deg);flex:none}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:.95rem 1.8rem;border-radius:999px;border:1px solid var(--sky-deep);background:var(--sky-deep);color:#fff;text-decoration:none;font-size:.72rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:.95rem 1.8rem;border-radius:999px;border:1px solid var(--sky-deep);background:var(--sky-deep);color:#fff;text-decoration:none;font-size:.72rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;transition:transform .25s ease,box-shadow .25s ease,background .25s ease;cursor:pointer}
 .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(60,123,166,.28)}
 .btn.ghost{background:transparent;color:var(--sky-deep)}
 .btn.ghost:hover{background:var(--sky-deep);color:#fff}
@@ -207,11 +213,10 @@ button{font:inherit;color:inherit}
 .bride{display:inline-block;margin-top:.6rem;padding:.7rem 1.3rem;border:1px solid var(--gold-light);border-radius:999px;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#fff}
 
 /* ---------- Galería ---------- */
-.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:1.8rem}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:1.8rem;padding-bottom:22px}
 .gal .ph{aspect-ratio:3/4;border:1px solid var(--gold-light)}
 .gal .ph:nth-child(2){transform:translateY(22px)}
 .gal .ph:nth-child(4){transform:translateY(22px)}
-.gal{padding-bottom:22px}
 
 /* ---------- Info ---------- */
 .info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:1.8rem;text-align:left}
@@ -226,8 +231,9 @@ button{font:inherit;color:inherit}
 .qr::after{top:-7px;right:-7px;border-left:0;border-bottom:0}
 .qr i::before{bottom:-7px;left:-7px;border-right:0;border-top:0}
 .qr i::after{bottom:-7px;right:-7px;border-left:0;border-top:0}
-.qr .ph{background:repeating-conic-gradient(#EEF6FB 0 25%,#fff 0 50%) 0 0/20px 20px;background-size:contain;background-repeat:no-repeat}
+.qr .ph{width:100%;height:100%;background:repeating-conic-gradient(#EEF6FB 0 25%,#fff 0 50%) 0 0/20px 20px;background-size:contain;background-repeat:no-repeat;background-position:center}
 .qr .ph.has{background-color:#fff}
+.qr .ph img{width:100%;height:100%;object-fit:contain;display:block}
 
 /* ---------- RSVP ---------- */
 .rsvp{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:1.8rem}
@@ -245,6 +251,8 @@ button{font:inherit;color:inherit}
   html{scroll-behavior:auto}
 }
 </style>
+</head>
+<body>
 
 <div id="intro" aria-live="polite">
   <div class="door l"><div class="band"></div></div>
@@ -286,7 +294,7 @@ button{font:inherit;color:inherit}
   <span class="eq" aria-hidden="true"><span></span><span></span><span></span></span>
 </button>
 
-<audio id="song" src="perfect.mp3" loop preload="none"></audio>
+<audio id="song" src="Ed%20Sheeran%20-%20Perfect(MP3_160K).mp3" loop preload="auto"></audio>
 <canvas id="fx" aria-hidden="true"></canvas>
 
 <main>
@@ -478,38 +486,44 @@ button{font:inherit;color:inherit}
       <div class="info">
         <div class="reveal"><h3>Puntualidad</h3><p>Por favor, sé muy puntual con el horario establecido. La ceremonia comienza a las 10:00.</p></div>
         <div class="reveal" style="--d:.1s"><h3>Invitación personal</h3><p>Esta invitación es individual e intransferible.</p></div>
-        <div class="reveal"><h3>Acompañante</h3><p>El número de invitados es limitado. Si deseas venir acompañado, avísanos con anticipación.</p></div>
-        <div class="reveal" style="--d:.1s"><h3>Confirmación</h3><p>Confirma tu asistencia hasta el 7 de diciembre.</p></div>
+        <div class="reveal"><h3>Acompañante</h3><p>El número de invitados es limitado. Si deseas venir acompañado, consúltanos previamente.</p></div>
+        <div class="reveal" style="--d:.1s"><h3>Celebración</h3><p>Compartiremos una jornada especial en familia para celebrar nuestro matrimonio.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- REGALOS -->
+  <!-- REGALOS / QR -->
   <section>
     <div class="inner">
-      <p class="eyebrow reveal">Con gratitud</p>
+      <p class="eyebrow reveal">Detalle de cariño</p>
       <h2 class="h2 reveal">Regalos</h2>
-      <p class="lead reveal">Tu presencia es nuestro mejor regalo. Si deseas bendecirnos con un obsequio, escanea este código.</p>
-      <div class="qr reveal"><div class="ph" data-photo="qr" data-fit="contain"><span class="lbl">Aquí irá<br>tu código QR</span></div><i></i></div>
+      <p class="lead reveal">Tu presencia es nuestro mayor regalo. Si deseas acompañarnos también con un detalle, puedes hacerlo escaneando nuestro código QR.</p>
+      <div class="qr reveal">
+        <i></i>
+        <div class="ph has" data-photo="qr">
+          <img src="QR.jpeg" alt="Código QR para regalos de boda">
+        </div>
+      </div>
+      <p class="small reveal">Escanea el código QR desde tu aplicación bancaria</p>
     </div>
   </section>
 
-  <!-- CONFIRMAR -->
+  <!-- RSVP -->
   <section class="alt">
     <div class="inner">
-      <p class="eyebrow reveal">Hasta el 7 de diciembre</p>
+      <p class="eyebrow reveal">Confirmación</p>
       <h2 class="h2 reveal">Confirma tu asistencia</h2>
-      <p class="lead reveal">Escríbenos por WhatsApp con tu nombre y cuántas personas asistirán.</p>
+      <p class="lead reveal">Ayúdanos a preparar todo con cariño confirmando tu asistencia.</p>
       <div class="rsvp">
         <div class="reveal">
           <span class="nm">Martin</span>
-          <span class="tel">+591 69771103</span>
-          <a class="btn" id="waM" href="https://wa.me/59169771103" target="_blank" rel="noopener">Confirmar</a>
+          <span class="tel">+591 70000000</span>
+          <a class="btn ghost" href="https://wa.me/59170000000?text=Hola%20Martin%2C%20confirmo%20mi%20asistencia%20a%20la%20boda%20del%2022%20de%20diciembre." target="_blank" rel="noopener">Confirmar por WhatsApp</a>
         </div>
         <div class="reveal" style="--d:.1s">
           <span class="nm">Yahely</span>
-          <span class="tel">+591 67877204</span>
-          <a class="btn" id="waY" href="https://wa.me/59167877204" target="_blank" rel="noopener">Confirmar</a>
+          <span class="tel">+591 70000000</span>
+          <a class="btn ghost" href="https://wa.me/59170000000?text=Hola%20Yahely%2C%20confirmo%20mi%20asistencia%20a%20la%20boda%20del%2022%20de%20diciembre." target="_blank" rel="noopener">Confirmar por WhatsApp</a>
         </div>
       </div>
     </div>
@@ -517,139 +531,222 @@ button{font:inherit;color:inherit}
 
   <!-- FINAL -->
   <footer class="end">
-    <div class="inner" style="padding-bottom:6rem">
-      <p class="eyebrow reveal">Con amor</p>
-      <div class="names reveal"><span>Martin</span><span class="amp">&amp;</span><span>Yahely</span></div>
+    <div class="inner">
+      <p class="eyebrow reveal">Con todo nuestro amor</p>
+      <div class="names reveal">
+        <span>Martin</span>
+        <span class="amp">&amp;</span>
+        <span>Yahely</span>
+      </div>
       <div class="orn reveal"><i></i></div>
-      <p class="trio reveal">Tú · Jesús · Yo</p>
-      <p class="small reveal" style="margin-top:1rem">22 · 12 · 2026 &nbsp;·&nbsp; Santa Cruz, Bolivia</p>
+      <p class="trio reveal">22 · Diciembre · 2026</p>
     </div>
   </footer>
 </main>
 
 <script>
-/* ===== CONFIGURACIÓN: edita aquí ===== */
-var CONFIG = {
-  music: "perfect.mp3",                       // archivo de audio junto a la página
-  musicFallback: "https://www.youtube.com/results?search_query=Ed+Sheeran+Perfect",
-  target: "2026-12-22T10:00:00-04:00",        // hora de Bolivia
-  photos: { hero: "", venue: "", g0: "", g1: "", g2: "", g3: "", qr: "" }  // rutas o data: URI
-};
+document.documentElement.classList.add('js','locked');
 
 (function(){
-  var root = document.documentElement;
-  root.classList.add('js','locked');
-  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const intro = document.getElementById('intro');
+  const bow = document.getElementById('bow');
+  const mini = document.getElementById('mini');
+  const song = document.getElementById('song');
+  const musicBtns = document.querySelectorAll('[data-music]');
+  const introMusicLbl = document.getElementById('introMusicLbl');
+  let playing = false;
+  let opening = false;
 
-  /* fotos y QR */
-  document.querySelectorAll('[data-photo]').forEach(function(el){
-    var src = CONFIG.photos[el.getAttribute('data-photo')];
-    if(!src) return;
-    el.style.backgroundImage = 'url("'+src+'")';
-    if(el.getAttribute('data-fit')==='contain'){ el.style.backgroundSize='contain'; el.style.backgroundRepeat='no-repeat'; el.style.backgroundPosition='center'; }
-    el.classList.add('has');
+  function syncMusicUI(){
+    musicBtns.forEach(btn => btn.classList.toggle('playing', playing));
+    if(mini){
+      mini.classList.toggle('playing', playing);
+    }
+    if(introMusicLbl){
+      introMusicLbl.textContent = playing ? 'Pausar música' : 'Escucha nuestra música';
+    }
+  }
+
+  function toggleMusic(forcePlay){
+    if(!song) return;
+    const shouldPlay = typeof forcePlay === 'boolean' ? forcePlay : !playing;
+    if(shouldPlay){
+      song.play().then(() => {
+        playing = true;
+        syncMusicUI();
+      }).catch(() => {
+        playing = false;
+        syncMusicUI();
+      });
+    } else {
+      song.pause();
+      playing = false;
+      syncMusicUI();
+    }
+  }
+
+  musicBtns.forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      toggleMusic();
+    });
   });
 
-  /* calendario diciembre 2026 (semana inicia en lunes) */
-  var cal = document.getElementById('cal');
-  ['L','M','M','J','V','S','D'].forEach(function(d){ var s=document.createElement('span'); s.className='dn'; s.textContent=d; cal.appendChild(s); });
-  var first = new Date(2026,11,1).getDay();
-  var off = (first+6)%7;
-  for(var i=0;i<off;i++){ cal.appendChild(document.createElement('span')); }
-  for(var d=1; d<=31; d++){ var c=document.createElement('span'); c.textContent=d; if(d===22){ c.className='hit'; c.setAttribute('aria-label','22 de diciembre, día de la boda'); } cal.appendChild(c); }
-
-  /* cuenta regresiva */
-  var target = new Date(CONFIG.target).getTime();
-  var eD=document.getElementById('cdD'), eH=document.getElementById('cdH'), eM=document.getElementById('cdM'), eS=document.getElementById('cdS');
-  function pad(n){ return String(n).padStart(2,'0'); }
-  function tick(){
-    var diff = target - Date.now();
-    if(diff <= 0){ document.getElementById('cd').hidden = true; document.getElementById('cdDone').hidden = false; return; }
-    var s = Math.floor(diff/1000);
-    eD.textContent = Math.floor(s/86400);
-    eH.textContent = pad(Math.floor(s%86400/3600));
-    eM.textContent = pad(Math.floor(s%3600/60));
-    eS.textContent = pad(s%60);
-  }
-  tick(); setInterval(tick, 1000);
-
-  /* WhatsApp con mensaje */
-  function wa(id, num, who){
-    var t = 'Hola '+who+', confirmo mi asistencia a su boda el 22 de diciembre. Mi nombre es: ';
-    document.getElementById(id).href = 'https://wa.me/'+num+'?text='+encodeURIComponent(t);
-  }
-  wa('waM','59169771103','Martin'); wa('waY','59167877204','Yahely');
-
-  /* música */
-  var audio = document.getElementById('song');
-  var playing = false, noAudio = false;
-  var introLbl = document.getElementById('introMusicLbl');
-  function sync(){
-    document.querySelectorAll('[data-music]').forEach(function(b){ b.classList.toggle('playing', playing); });
-    introLbl.textContent = playing ? 'Pausar música' : 'Escucha nuestra música';
-  }
-  function openFallback(){
-    var a = document.createElement('a'); a.href = CONFIG.musicFallback; a.target = '_blank'; a.rel = 'noopener';
-    document.body.appendChild(a); a.click(); a.remove();
-  }
-  function toggleMusic(){
-    if(playing){ audio.pause(); playing = false; sync(); return; }
-    if(noAudio){ openFallback(); return; }
-    var p; try{ p = audio.play(); }catch(e){ noAudio = true; openFallback(); return; }
-    if(p && p.then){
-      p.then(function(){ playing = true; sync(); })
-       .catch(function(e){ if(e && e.name !== 'NotAllowedError'){ noAudio = true; openFallback(); } });
-    } else { playing = true; sync(); }
-  }
-  audio.addEventListener('error', function(){ noAudio = true; });
-  audio.addEventListener('pause', function(){ playing = false; sync(); });
-  audio.addEventListener('play', function(){ playing = true; sync(); });
-  document.querySelectorAll('[data-music]').forEach(function(b){ b.addEventListener('click', toggleMusic); });
-
-  /* abrir invitación */
-  var intro = document.getElementById('intro'), opened = false;
-  function openInvite(){
-    if(opened) return; opened = true;
-    var k = reduce ? 0.2 : 1;
-    intro.classList.add('opening');
-    setTimeout(function(){ intro.classList.add('bands-out'); }, 1000*k);
-    setTimeout(function(){ intro.classList.add('doors-open'); root.classList.add('opened'); }, 1900*k);
-    setTimeout(function(){ root.classList.remove('locked'); window.scrollTo(0,0); }, 2600*k);
-    setTimeout(function(){ intro.classList.add('done'); document.getElementById('mini').hidden = false; }, 3600*k);
-  }
-  document.getElementById('bow').addEventListener('click', openInvite);
-
-  /* revelado al hacer scroll */
-  var els = [].slice.call(document.querySelectorAll('.reveal'));
-  if(!('IntersectionObserver' in window)){ els.forEach(function(e){ e.classList.add('in'); }); }
-  else{
-    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:.15, rootMargin:'0px 0px -5% 0px'});
-    els.forEach(function(e){ io.observe(e); });
+  if(mini){
+    mini.addEventListener('click', () => toggleMusic());
   }
 
-  /* destellos suaves */
-  if(reduce) return;
-  var cv = document.getElementById('fx'), cx = cv.getContext('2d'), W=0, H=0, ps=[], dpr=Math.min(window.devicePixelRatio||1,2);
-  function size(){ W=innerWidth; H=innerHeight; cv.width=W*dpr; cv.height=H*dpr; cx.setTransform(dpr,0,0,dpr,0,0); }
-  function make(init){
-    return { x:Math.random()*W, y:init?Math.random()*H:H+10, r:.8+Math.random()*2, vy:.18+Math.random()*.4, ph:Math.random()*6.28, sw:.2+Math.random()*.5, gold:Math.random()<.55 };
-  }
-  size(); addEventListener('resize', size);
-  var n = W<600 ? 22 : 38; for(var i=0;i<n;i++) ps.push(make(true));
-  var t0 = 0;
-  function frame(t){
-    cx.clearRect(0,0,W,H);
-    for(var i=0;i<ps.length;i++){
-      var p = ps[i]; p.y -= p.vy; p.ph += .02; p.x += Math.sin(p.ph)*p.sw;
-      if(p.y < -10){ ps[i] = make(false); continue; }
-      var a = .22 + .3*Math.abs(Math.sin(p.ph*1.3));
-      cx.globalAlpha = a; cx.fillStyle = p.gold ? '#D2B070' : '#8CC4E8';
-      cx.beginPath(); cx.arc(p.x, p.y, p.r, 0, 6.283); cx.fill();
+  song.addEventListener('play', () => { playing = true; syncMusicUI(); });
+  song.addEventListener('pause', () => { playing = false; syncMusicUI(); });
+
+  function openInvitation(){
+    if(opening) return;
+    opening = true;
+    if(!playing){
+      toggleMusic(true);
     }
-    requestAnimationFrame(frame);
+    intro.classList.add('opening');
+    setTimeout(() => {
+      intro.classList.add('bands-out');
+    }, 650);
+    setTimeout(() => {
+      intro.classList.add('doors-open');
+      document.documentElement.classList.remove('locked');
+      document.documentElement.classList.add('opened');
+      if(mini) mini.hidden = false;
+      spawnConfetti();
+    }, 1050);
+    setTimeout(() => {
+      intro.classList.add('done');
+      intro.setAttribute('hidden', '');
+    }, 2600);
   }
-  requestAnimationFrame(frame);
+
+  if(bow){
+    bow.addEventListener('click', openInvitation);
+  }
+
+  // Cuenta regresiva: 22 de diciembre de 2026, 10:00 a.m. (-04:00)
+  const target = new Date('2026-12-22T10:00:00-04:00').getTime();
+  const elD = document.getElementById('cdD');
+  const elH = document.getElementById('cdH');
+  const elM = document.getElementById('cdM');
+  const elS = document.getElementById('cdS');
+  const cdBox = document.getElementById('cd');
+  const cdDone = document.getElementById('cdDone');
+
+  function updateCountdown(){
+    const diff = target - Date.now();
+    if(diff <= 0){
+      if(cdBox) cdBox.hidden = true;
+      if(cdDone) cdDone.hidden = false;
+      return;
+    }
+    const d = Math.floor(diff / 86400000);
+    const h = Math.floor((diff % 86400000) / 3600000);
+    const m = Math.floor((diff % 3600000) / 60000);
+    const s = Math.floor((diff % 60000) / 1000);
+    if(elD) elD.textContent = String(d).padStart(2, '0');
+    if(elH) elH.textContent = String(h).padStart(2, '0');
+    if(elM) elM.textContent = String(m).padStart(2, '0');
+    if(elS) elS.textContent = String(s).padStart(2, '0');
+  }
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+
+  // Calendario Diciembre 2026 (1 de diciembre de 2026 es martes)
+  const cal = document.getElementById('cal');
+  if(cal){
+    const days = ['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'];
+    days.forEach(d => {
+      const s = document.createElement('span');
+      s.className = 'dn';
+      s.textContent = d;
+      cal.appendChild(s);
+    });
+    // 1 de diciembre 2026 es martes => 1 espacio vacío (Lunes)
+    for(let i = 0; i < 1; i++){
+      cal.appendChild(document.createElement('span'));
+    }
+    for(let day = 1; day <= 31; day++){
+      const s = document.createElement('span');
+      s.textContent = String(day);
+      if(day === 22){
+        s.className = 'hit';
+        s.setAttribute('aria-current', 'date');
+      }
+      cal.appendChild(s);
+    }
+  }
+
+  // Revelado al hacer scroll
+  const reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.14 });
+    reveals.forEach(el => io.observe(el));
+  } else {
+    reveals.forEach(el => el.classList.add('in'));
+  }
+
+  // Destellos suaves al abrir
+  function spawnConfetti(){
+    const canvas = document.getElementById('fx');
+    if(!canvas || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const ctx = canvas.getContext('2d');
+    const resize = () => {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    };
+    resize();
+    window.addEventListener('resize', resize, { passive: true });
+
+    const colors = ['#A8D5F0', '#E3CB9C', '#B38D52', '#ffffff'];
+    const particles = Array.from({ length: 48 }, () => ({
+      x: Math.random() * canvas.width,
+      y: -20 - Math.random() * 140,
+      r: 3 + Math.random() * 4.5,
+      vy: 1.4 + Math.random() * 2.2,
+      vx: -1 + Math.random() * 2,
+      rot: Math.random() * Math.PI * 2,
+      vr: (-0.04 + Math.random() * 0.08),
+      color: colors[Math.floor(Math.random() * colors.length)],
+      alpha: 0.9
+    }));
+
+    let frame = 0;
+    function tick(){
+      frame++;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      let alive = false;
+      particles.forEach(p => {
+        p.x += p.vx + Math.sin(frame * 0.03 + p.r) * 0.4;
+        p.y += p.vy;
+        p.rot += p.vr;
+        if(frame > 90) p.alpha -= 0.012;
+        if(p.alpha > 0 && p.y < canvas.height + 20){
+          alive = true;
+          ctx.save();
+          ctx.globalAlpha = Math.max(0, p.alpha);
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.rot);
+          ctx.fillStyle = p.color;
+          ctx.fillRect(-p.r, -p.r * 0.6, p.r * 2, p.r * 1.2);
+          ctx.restore();
+        }
+      });
+      if(alive) requestAnimationFrame(tick);
+      else ctx.clearRect(0, 0, canvas.width, canvas.height);
+    }
+    requestAnimationFrame(tick);
+  }
 })();
 </script>
-
-</body></html>
+</body>
+</html>
