@@ -542,7 +542,7 @@ var CONFIG = {
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* fotos y QR */
-  document.querySelectorAll('[QR.jpeg]').forEach(function(el){
+  document.querySelectorAll('[data-photo]').forEach(function(el){
     var src = CONFIG.photos[el.getAttribute('data-photo')];
     if(!src) return;
     el.style.backgroundImage = 'url("'+src+'")';
