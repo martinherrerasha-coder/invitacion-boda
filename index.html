@@ -614,13 +614,12 @@ document.documentElement.classList.add('js','locked');
     });
   });
 
-  if(mini){
-    mini.addEventListener('click', () => toggleMusic());
+  if(mini){mini.addEventListener('click', () => toggleMusic());
   }
-
+if (song) {
   song.addEventListener('play', () => { playing = true; syncMusicUI(); });
   song.addEventListener('pause', () => { playing = false; syncMusicUI(); });
-
+}
   function openInvitation(){
     if(opening) return;
     opening = true;
